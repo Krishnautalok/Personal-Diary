@@ -43,7 +43,7 @@
 
 Alternatively, you can use the provided JAR file without compiling the source code.
 
-1. Download the JAR file from the [Releases](https://github.com/yourusername/MyDiary-Desktop-App/releases) page.
+1. Download the JAR file from the [Releases](https://github.com/Krishnautalok/MyDiary-Desktop-App/releases) page.
 
 2. Open a terminal or command prompt.
 
